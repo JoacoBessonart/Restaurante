@@ -4,6 +4,7 @@
 // </copyright>
 //------------------------------------------------------------------------------
 
+using System;
 using System.Collections;
 
 namespace Ucu.Poo.Restaurant
@@ -16,4 +17,29 @@ namespace Ucu.Poo.Restaurant
     {
         private ArrayList dishes = new ArrayList();
     }
+
+    public void AddDish(Dish dish)
+    {
+            dishes.Add(dish);
+    }
+    public void RemoveDish(Dish dish)
+    {
+     dishes.Remove(dish);        }
+    public Dish GetDishByName(string name)
+        {
+         int largo = dishes.Count;
+            for (int i = 0 ; i < largo ; i++)
+            {
+                Dish dish = (Dish)dishes[i];
+                if (dish.Name == name)
+                {
+                    return dish;
+                }
+            }
+                    return null;
+        }
+
+
 }
+
+
