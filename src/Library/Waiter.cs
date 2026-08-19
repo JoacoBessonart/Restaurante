@@ -14,5 +14,22 @@ namespace Ucu.Poo.Restaurant
     public class Waiter
     {
         private ArrayList assignedTables = new ArrayList();
+
+        public string Name { get; set; }
+
+        public Waiter(string name)
+        {
+            this.Name = name;
+        }
+
+        public void AssignTable(Table table)
+        {
+            assignedTables.Add(table);
+        }
+
+        public void TakeOrder(Table table, Dish Dish)
+        {
+            add.TakeOrder(table)
+        }
     }
 }
