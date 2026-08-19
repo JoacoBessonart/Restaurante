@@ -27,9 +27,9 @@ namespace Ucu.Poo.Restaurant
             assignedTables.Add(table);
         }
 
-        public void TakeOrder(Table table, Dish Dish)
+        public void TakeOrder(Table table, Dish dish)
         {
-            add.TakeOrder(table)
+            table.AddToOrder(dish);
         }
     }
 }

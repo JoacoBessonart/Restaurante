@@ -14,12 +14,12 @@ namespace Ucu.Poo.Restaurant
     /// </summary>
     public class Table
     {
-        public Table(string number)
+        public Table(int number)
         {
             this.number = number;
         }
-        private string number;
-        public string Number
+        private int number;
+        public int Number
         {
             get {return number; } set {number = value; }
         }
