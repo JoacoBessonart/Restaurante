@@ -18,7 +18,7 @@ namespace Ucu.Poo.Restaurant
     {
         this.Name = name;
         this.Price = price;
-        this.IsVegetarian = isVegetarian
+        this.IsVegetarian = isVegetarian;
      
     }
 
