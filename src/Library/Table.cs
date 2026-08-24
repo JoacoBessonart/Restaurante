@@ -6,6 +6,7 @@
 
 using System;
 using System.Collections;
+using System.Collections.Generic;
 
 namespace Ucu.Poo.Restaurant
 {
@@ -55,6 +56,18 @@ namespace Ucu.Poo.Restaurant
         public void AddToOrder(Dish dish)
         {
             order.Add(dish);
+        }
+
+        public double GetTotal(List<Dish> order)
+        {
+            double suma = 0;
+
+            foreach (Dish dish in order)
+            {
+                suma += dish.Price;
+            }
+
+            return suma;
         }
     }
 }
